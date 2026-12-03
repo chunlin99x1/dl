@@ -9,5 +9,10 @@ __pycache__/
 # 训练产物
 runs/
 
+# 大文件数据集（GitHub 单文件限制 100MB）
+05-dl/data/train.csv
+05-dl/data/fashion-mnist_train.csv
+05-dl/data/*.zip
+
 # macOS
 .DS_Store
